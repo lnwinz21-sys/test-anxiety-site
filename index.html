@@ -1,0 +1,746 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.2">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="utf-8" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;Overcome Test Anxiety&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>:root{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--bg:#0b1220;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--card:#121b2e;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--soft:#18233c;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--text:#e9eefc;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--muted:#b9c4e6;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--accent:#7aa7ff;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--good:#77e3b5;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--warn:#ffd27a;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--danger:#ff7a9b;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>*{box-sizing:border-box}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin:0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: radial-gradient(1200px 600px at 20% 10%, #17244a 0%, var(--bg) 55%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color:var(--text);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height:1.5;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>a{color:var(--accent); text-decoration:none}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>a:hover{text-decoration:underline}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>header{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position:sticky; top:0; z-index:10;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(11,18,32,0.8);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>backdrop-filter: blur(10px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-bottom:1px solid rgba(255,255,255,0.08);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.wrap{max-width:1100px; margin:0 auto; padding:16px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.nav{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display:flex; gap:10px; flex-wrap:wrap; align-items:center; justify-content:space-between;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.brand{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display:flex; align-items:center; gap:10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight:800; letter-spacing:0.3px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.pill{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display:inline-flex; align-items:center; gap:8px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding:6px 10px; border-radius:999px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background:rgba(122,167,255,0.12);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border:1px solid rgba(122,167,255,0.25);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color:var(--text);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size:13px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>nav a{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display:inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding:8px 10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius:10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color:var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight:600;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size:14px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>nav a:hover{background:rgba(255,255,255,0.06); color:var(--text); text-decoration:none}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.hero{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding:26px 0 8px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.grid{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display:grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: 1.2fr 0.8fr;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap:16px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media (max-width: 900px){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.grid{grid-template-columns:1fr}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.card{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.03));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border:1px solid rgba(255,255,255,0.09);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius:16px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding:16px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 10px 30px rgba(0,0,0,0.25);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.card h2,.card h3{margin:0 0 8px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.muted{color:var(--muted)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.kpis{display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-top:10px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media (max-width: 700px){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.kpis{grid-template-columns:1fr}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.kpi{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background:rgba(255,255,255,0.04);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border:1px solid rgba(255,255,255,0.08);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius:14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding:12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.kpi b{font-size:18px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btns{display:flex; gap:10px; flex-wrap:wrap; margin-top:10px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>button{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor:pointer;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border:1px solid rgba(255,255,255,0.14);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background:rgba(122,167,255,0.15);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color:var(--text);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding:10px 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius:12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight:700;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>button.secondary{background:rgba(255,255,255,0.06)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>button.good{background:rgba(119,227,181,0.15)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>button.warn{background:rgba(255,210,122,0.15)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>button:active{transform:translateY(1px)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>section{padding:10px 0}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.two{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display:grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns:1fr 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap:16px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media (max-width: 900px){.two{grid-template-columns:1fr}}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ul{margin:8px 0 0 18px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.tag{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display:inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size:12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding:4px 8px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius:999px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background:rgba(255,255,255,0.06);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border:1px solid rgba(255,255,255,0.10);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color:var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-right:6px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top:6px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.box{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background:rgba(255,255,255,0.04);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border:1px solid rgba(255,255,255,0.08);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius:14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding:12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top:10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.row{display:flex; gap:10px; flex-wrap:wrap}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>input, select, textarea{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width:100%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background:rgba(255,255,255,0.05);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border:1px solid rgba(255,255,255,0.12);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color:var(--text);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius:12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding:10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>outline:none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>label{font-size:13px; color:var(--muted); font-weight:700}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.col{flex:1; min-width:180px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.chat{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height:260px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow:auto;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding:12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background:rgba(0,0,0,0.18);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border:1px solid rgba(255,255,255,0.10);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius:14px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.msg{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width:88%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin:8px 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding:10px 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius:14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border:1px solid rgba(255,255,255,0.12);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background:rgba(255,255,255,0.06);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.me{margin-left:auto; background:rgba(122,167,255,0.14)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.bot{margin-right:auto}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.small{font-size:12px; color:var(--muted)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.callout{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-left:4px solid rgba(122,167,255,0.8);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding-left:10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top:10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>footer{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding:30px 0 50px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color:var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.danger{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background:rgba(255,122,155,0.10);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border:1px solid rgba(255,122,155,0.25);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius:14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding:12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1">&lt;header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="wrap nav"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="brand"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;span class="pill"&gt;Overcome Test Anxiety&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;span class="small"&gt;A supportive space to learn, reset your body, and build a plan.&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;nav&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a href="#learn"&gt;Learn&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a href="#physiology"&gt;Physiology Reset&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a href="#plan"&gt;Study Plan&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a href="#chatbot"&gt;Support Chatbot&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a href="#evaluation"&gt;Evaluation&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a href="#ai"&gt;AI Documentation&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/nav&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p1">&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;main class="wrap"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section class="hero"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2&gt;You are welcome here.&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="muted"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Test anxiety is common. This site focuses on a simple solution:</p>
+<p class="p1"><span class="Apple-converted-space">          </span>use your body (physiology) to calm the threat signal so your brain can switch into “I can do this” mode.</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="kpis"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="kpi"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;b&gt;1&lt;/b&gt;&lt;div class="muted"&gt;Reset your nervous system&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="kpi"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;b&gt;2&lt;/b&gt;&lt;div class="muted"&gt;Build a realistic plan&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="kpi"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;b&gt;3&lt;/b&gt;&lt;div class="muted"&gt;Use support + reinforcement&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="btns"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button class="good" onclick="scrollToId('physiology')"&gt;Start a 2-minute reset&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button class="secondary" onclick="scrollToId('chatbot')"&gt;Talk to the chatbot&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="callout small"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>If you feel unsafe or might harm yourself, call or text &lt;b&gt;988&lt;/b&gt; (US) or your local emergency number.</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h3&gt;Quick check-in&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="muted"&gt;How strong is your test anxiety right now?&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="col"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label for="anx"&gt;0 to 10&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;input id="anx" type="number" min="0" max="10" value="5" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="col"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label&gt;&amp;nbsp;&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button class="warn" style="width:100%" onclick="saveCheckIn()"&gt;Save&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="small"&gt;Saved check-ins (latest 5):&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div id="checkins" class="muted"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="learn"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="two"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2&gt;Comprehensive Problem Analysis&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="tag"&gt;Psychology&lt;/div&gt;&lt;div class="tag"&gt;Social&lt;/div&gt;&lt;div class="tag"&gt;Culture&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="muted"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Test anxiety is more than “nerves”. It can trigger a threat response that makes it harder to focus, remember, and think clearly.</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;&lt;b&gt;Body:&lt;/b&gt; fast heart rate, tight chest, shaky hands, nausea, sweating.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;&lt;b&gt;Mind:&lt;/b&gt; “I’m going to fail”, blanking out, racing thoughts, worry loops.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;&lt;b&gt;Behavior:&lt;/b&gt; avoidance, procrastination, cramming, checking answers repeatedly.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;b&gt;Why it happens (simple):&lt;/b&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="muted"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Your brain tries to protect you. It reads the test as a threat, turns on stress hormones, and steals resources from memory and attention.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h3&gt;Social, cultural, and psychological factors&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;&lt;b&gt;Pressure:&lt;/b&gt; grades, scholarships, family expectations, competition.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;&lt;b&gt;Past experiences:&lt;/b&gt; previous poor test outcomes can train fear.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;&lt;b&gt;Identity stress:&lt;/b&gt; feeling judged, stereotype pressure, perfectionism.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;&lt;b&gt;Resources:&lt;/b&gt; unequal access to tutoring, time, quiet study space.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;&lt;b&gt;Learning habits:&lt;/b&gt; cramming increases stress and reduces confidence.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;b&gt;Goal:&lt;/b&gt; reduce the threat signal and replace “fail mode” with “ready mode”.</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="physiology"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h2&gt;Detailed Solution: Physiology first&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p class="muted"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>Instead of arguing with anxious thoughts, we calm the body. When the body calms, the brain gets the message: “I’m safe enough to perform.”</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="two"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;2-minute reset&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ol class="muted"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;&lt;b&gt;Exhale longer than inhale:&lt;/b&gt; inhale 4 seconds, exhale 6 seconds, repeat.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;&lt;b&gt;Relax jaw + shoulders:&lt;/b&gt; drop shoulders, unclench jaw, loosen hands.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;&lt;b&gt;Label it:&lt;/b&gt; “This is my body getting ready.”&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ol&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="btns"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button class="good" onclick="startBreath(4,6,120)"&gt;Start 2 minutes&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button class="secondary" onclick="stopBreath()"&gt;Stop&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="small"&gt;Timer:&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="breathUI" style="font-weight:800; font-size:18px"&gt;Ready&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;Before the test (5 minutes)&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul class="muted"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;3 rounds of slow breathing (4 in, 6 out).&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Progressive muscle release: tense 3 seconds, release 6 seconds (hands, shoulders, legs).&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Performance cue: “I prepared. I can earn points.”&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;During the test (30 seconds)&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul class="muted"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Feet on floor, exhale slowly.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Pick the easiest question first to build momentum.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;If you blank: look away, breathe once, return.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="plan"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h2&gt;Implementation Plan: Make a passing plan&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p class="muted"&gt;Turn stress into steps. Small wins train your brain to expect success.&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="col"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;label for="examDate"&gt;Test date&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;input id="examDate" type="date" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="col"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;label for="minutes"&gt;Minutes per day&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;select id="minutes"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;option&gt;20&lt;/option&gt;&lt;option&gt;30&lt;/option&gt;&lt;option&gt;45&lt;/option&gt;&lt;option&gt;60&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="col"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;label for="topics"&gt;Topics (comma-separated)&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;input id="topics" placeholder="Chapter 3, Vocab, Practice test, Lab review" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="btns"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button class="good" onclick="makePlan()"&gt;Create plan&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button class="secondary" onclick="clearPlan()"&gt;Clear&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;b&gt;Your plan:&lt;/b&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="planOut" class="muted"&gt;Add your info, then click “Create plan”.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="chatbot"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h2&gt;AI Component: Support Chatbot&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p class="muted"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>This chatbot motivates you, helps you reset your body, and builds a simple plan.</p>
+<p class="p1"><span class="Apple-converted-space">        </span>It is supportive, not a replacement for professional care.</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="two"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="chat" id="chat"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="row" style="margin-top:10px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="col"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;input id="chatInput" placeholder="Type here..." /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="width:140px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;button style="width:100%" onclick="sendChat()"&gt;Send&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="btns"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button class="secondary" onclick="quick('I feel anxious')"&gt;I feel anxious&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button class="secondary" onclick="quick('Help me make a plan')"&gt;Make a plan&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button class="secondary" onclick="quick('Give me encouragement')"&gt;Encouragement&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="small"&gt;Privacy: this demo saves chat locally in your browser only.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;Positive reinforcement ideas&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul class="muted"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;“One small session counts.”&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;“Calm body, clear mind.”&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;“Passing is built from points, not perfection.”&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;Motivation tools&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul class="muted"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Reward after study: snack, walk, show, break.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Study with a timer: 20 minutes on, 5 minutes off.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Track wins: “I reviewed 10 terms” is a win.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="evaluation"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h2&gt;Evaluation Framework&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p class="muted"&gt;How we measure success and improve the solution.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="two"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;Impact measures&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul class="muted"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Before vs after anxiety rating (0 to 10) each week.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Study consistency: days completed per week.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Confidence rating before test day.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Optional: test score change (if user wants).&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;Limitations + improvements&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul class="muted"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Not medical care, not crisis support.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Different people need different strategies.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Future: more personalized plans, accessibility options, more coping skills.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="ai"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h2&gt;AI Component Documentation&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="two"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;How AI is integrated&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul class="muted"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Chatbot provides: encouragement, physiology reset prompts, simple study plan steps.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Uses a safe, rule-based conversation flow in this demo.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;Prompts (examples you can document)&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul class="muted"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;“Help me calm down in 60 seconds.”&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;“Make a 7-day study plan for these topics.”&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;“Give positive reinforcement without being cheesy.”&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;Effectiveness and limitations&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul class="muted"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Effective for: quick calming, motivation, structure.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Limited because: it cannot diagnose, and it may miss personal context.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;Ethical considerations&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul class="muted"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Be clear it is support, not therapy.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Encourage professional help when needed.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Minimize data collection and avoid sensitive personal details.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="danger" style="margin-top:12px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;b&gt;Need immediate help?&lt;/b&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="muted"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>If you are in danger or thinking about self-harm, call or text &lt;b&gt;988&lt;/b&gt; (US) or your local emergency number.</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section id="learning"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h2&gt;Evidence of Learning Process&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p class="muted"&gt;Use this section to show your journey (you can edit these bullets).&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="two"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;Research notes (sample)&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul class="muted"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Stress response affects memory and attention.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Slow exhale breathing can reduce arousal.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Small, consistent practice increases confidence.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;Challenges and fixes (sample)&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul class="muted"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Challenge: users want quick relief. Fix: 2-minute reset tool.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Challenge: overwhelm. Fix: short daily plan with small wins.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Challenge: motivation. Fix: reinforcement and reminders.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;footer&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="wrap"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="small"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>Overcome Test Anxiety. Educational and supportive content only. Not medical advice.</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/footer&gt;</p>
+<p class="p1">&lt;/main&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>function scrollToId(id){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById(id).scrollIntoView({behavior:"smooth", block:"start"});</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// Check-ins</p>
+<p class="p1"><span class="Apple-converted-space">  </span>function loadCheckins(){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const arr = JSON.parse(localStorage.getItem("ota_checkins") || "[]");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const last = arr.slice(-5).reverse();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("checkins").textContent =</p>
+<p class="p1"><span class="Apple-converted-space">      </span>last.length ? last.map(x =&gt; `${x.date}: ${x.val}/10`).join(" | ") : "None yet.";</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>function saveCheckIn(){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const v = Math.max(0, Math.min(10, Number(document.getElementById("anx").value || 0)));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const arr = JSON.parse(localStorage.getItem("ota_checkins") || "[]");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const d = new Date();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const date = d.toLocaleDateString() + " " + d.toLocaleTimeString([], {hour:"2-digit", minute:"2-digit"});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>arr.push({date, val:v});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>localStorage.setItem("ota_checkins", JSON.stringify(arr));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>loadCheckins();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// Breathing timer</p>
+<p class="p1"><span class="Apple-converted-space">  </span>let breathTimer = null;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>let breathEnd = 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>function startBreath(inSec, outSec, totalSec){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>stopBreath();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const ui = document.getElementById("breathUI");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const start = Date.now();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>breathEnd = start + totalSec*1000;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function tick(){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const now = Date.now();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const leftMs = breathEnd - now;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if(leftMs &lt;= 0){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>ui.textContent = "Done. Notice any shift, even small.";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>stopBreath();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const cycle = inSec + outSec;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const t = Math.floor((now - start)/1000) % cycle;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const phase = (t &lt; inSec) ? "Inhale" : "Exhale";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const phaseLeft = (t &lt; inSec) ? (inSec - t) : (cycle - t);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const left = Math.ceil(leftMs/1000);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>ui.textContent = `${phase} (${phaseLeft}s) | ${left}s left`;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>tick();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>breathTimer = setInterval(tick, 250);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>function stopBreath(){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if(breathTimer) clearInterval(breathTimer);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>breathTimer = null;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// Plan generator</p>
+<p class="p1"><span class="Apple-converted-space">  </span>function daysUntil(dateStr){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if(!dateStr) return null;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const d = new Date(dateStr + "T00:00:00");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const now = new Date();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const diff = d.getTime() - now.getTime();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>return Math.max(0, Math.ceil(diff / (1000*60*60*24)));</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>function makePlan(){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const examDate = document.getElementById("examDate").value;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const mins = document.getElementById("minutes").value;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const topicsRaw = document.getElementById("topics").value.trim();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const topics = topicsRaw ? topicsRaw.split(",").map(s=&gt;s.trim()).filter(Boolean) : [];</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const dleft = daysUntil(examDate);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>if(!examDate || dleft === null){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById("planOut").textContent = "Add a test date first.";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const blocks = Math.min(14, Math.max(3, dleft)); // keep it simple</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const tlist = topics.length ? topics : ["Review notes", "Practice questions", "Teach it out loud"];</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const lines = [];</p>
+<p class="p1"><span class="Apple-converted-space">    </span>lines.push(`Days until test: ${dleft}. Daily time: ${mins} minutes.`);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>lines.push(`Plan length: ${blocks} days.`);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>lines.push("");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>for(let i=1;i&lt;=blocks;i++){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const topic = tlist[(i-1) % tlist.length];</p>
+<p class="p1"><span class="Apple-converted-space">      </span>lines.push(`Day ${i}: 5 min calm breathing + ${mins-10} min ${topic} + 5 min quick self-test.`);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>lines.push("");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>lines.push("Test-day script: slow exhale, start with easiest questions, earn points step by step.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("planOut").textContent = lines.join("\n");</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>function clearPlan(){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("planOut").textContent = "Add your info, then click “Create plan”.";</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// Chatbot (rule-based)</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const chatEl = document.getElementById("chat");</p>
+<p class="p1"><span class="Apple-converted-space">  </span>let botState = { step: "start", topics: [], examDate: "", mins: "30" };</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>function addMsg(text, who){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const div = document.createElement("div");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>div.className = "msg " + (who === "me" ? "me" : "bot");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>div.textContent = text;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>chatEl.appendChild(div);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>chatEl.scrollTop = chatEl.scrollHeight;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>function botSay(text){ addMsg(text, "bot"); }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>function meSay(text){ addMsg(text, "me"); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>function initChat(){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const saved = JSON.parse(localStorage.getItem("ota_chat") || "[]");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>saved.forEach(m =&gt; addMsg(m.t, m.w));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if(saved.length === 0){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>botSay("Hi. You are welcome here. Tell me what you are feeling, or type: anxious, plan, or encouragement.");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>persistChat();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>function persistChat(){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const msgs = Array.from(chatEl.querySelectorAll(".msg")).map(d =&gt; ({</p>
+<p class="p1"><span class="Apple-converted-space">      </span>t: d.textContent,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>w: d.classList.contains("me") ? "me" : "bot"</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>localStorage.setItem("ota_chat", JSON.stringify(msgs.slice(-60)));</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>function quick(text){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById("chatInput").value = text;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>sendChat();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>function sendChat(){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const input = document.getElementById("chatInput");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const text = (input.value || "").trim();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if(!text) return;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>input.value = "";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>meSay(text);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const lower = text.toLowerCase();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Simple intent routing</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if(lower.includes("anx") || lower.includes("panic") || lower.includes("stress")){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>botSay("Let’s calm your body first. Inhale 4 seconds, exhale 6 seconds. Do 6 rounds. I’ll wait.");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>botSay("After that, say: “My body is getting ready. I can earn points.” Want a short plan too?");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>botState.step = "offerPlan";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>persistChat(); return;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>if(lower.includes("encour") || lower.includes("motivat") || lower.includes("pep")){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>botSay("You do not need perfect. You need progress. One focused session today is a win.");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>botSay("If your brain says “fail”, answer with action: breathe once, then do one small task.");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>persistChat(); return;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>if(lower.includes("plan")){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>botSay("Okay. What is your test date? (type like 2025-12-20)");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>botState.step = "getDate";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>persistChat(); return;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// State machine</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if(botState.step === "offerPlan"){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if(lower.includes("yes") || lower.includes("sure") || lower.includes("ok")){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>botSay("Great. What is your test date? (type like 2025-12-20)");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>botState.step = "getDate";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>botSay("No problem. If anxiety spikes, do one slow exhale and start with the easiest question.");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>botState.step = "start";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>persistChat(); return;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>if(botState.step === "getDate"){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if(/^\d{4}-\d{2}-\d{2}$/.test(text)){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>botState.examDate = text;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>botSay("Got it. How many minutes per day can you study? (20, 30, 45, 60)");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>botState.step = "getMins";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>botSay("Please type the date like 2025-12-20.");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>persistChat(); return;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>if(botState.step === "getMins"){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const ok = ["20","30","45","60"].includes(text.trim());</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if(ok){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>botState.mins = text.trim();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>botSay("List 3 to 6 topics, separated by commas.");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>botState.step = "getTopics";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>botSay("Choose one: 20, 30, 45, 60.");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>persistChat(); return;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>if(botState.step === "getTopics"){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const topics = text.split(",").map(s=&gt;s.trim()).filter(Boolean);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if(topics.length){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>botState.topics = topics.slice(0,6);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const dleft = daysUntil(botState.examDate);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const blocks = Math.min(7, Math.max(3, dleft ?? 7));</p>
+<p class="p1"><span class="Apple-converted-space">        </span>botSay(`Here’s a simple ${blocks}-day plan. Daily time: ${botState.mins} minutes.`);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>for(let i=1;i&lt;=blocks;i++){</p>
+<p class="p1"><span class="Apple-converted-space">          </span>const topic = botState.topics[(i-1) % botState.topics.length];</p>
+<p class="p1"><span class="Apple-converted-space">          </span>botSay(`Day ${i}: 5 min breathing + ${Number(botState.mins)-10} min ${topic} + 5 min quick self-test.`);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>botSay("Reminder: calm body first. Then earn points step by step. You can do this.");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>botState.step = "start";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>botSay("Type at least 1 topic, separated by commas.");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>persistChat(); return;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Default helpful reply</p>
+<p class="p1"><span class="Apple-converted-space">    </span>botSay("I hear you. If you want, type: anxious (for a calm reset), plan (to build steps), or encouragement.");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>persistChat();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// Init</p>
+<p class="p1"><span class="Apple-converted-space">  </span>loadCheckins();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>initChat();</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
